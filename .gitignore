@@ -1,0 +1,27 @@
+# OS/editor files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local tool state
+.serena/
+
+# Bundler and RubyGems local state
+.bundle/
+vendor/bundle/
+pkg/
+*.gem
+
+# Test and documentation outputs
+coverage/
+.yardoc/
+doc/
+rdoc/
+
+# Runtime output
+log/
+tmp/
+*.log
+steps.txt
+sangi_steps.txt
