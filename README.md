@@ -1,5 +1,9 @@
 # 算木
 
+[![Gem Version](https://img.shields.io/gem/v/sangi.svg)](https://rubygems.org/gems/sangi)
+[![Ruby](https://img.shields.io/badge/ruby-%3E%3D%203.1.0-CC342D.svg?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 此器者，象算木之法，以西字之畫陳整數加減之程者也。其器以紅玉之術作之，行於命令之列。甲行、乙行存本數以爲觀，作行則置棒一枚，去棒一枚，令算術進退之迹，皆見於目。
 
 ## 置法
