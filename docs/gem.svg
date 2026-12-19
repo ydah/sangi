@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>sangi</title>
-  <path fill="#5821a6" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#5b3bd8" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#54187b" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#5b29d1" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M23 27h34v26H23z M23 40h34 M34 27v13 M46 27v13 M40 40v13" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>sangi — Counting rods on a calculation board</title>
+  <path stroke="#B89063" stroke-width="2" fill="none" d="M35 9V91M66 9V91M5 50H95"/>
+  <path stroke="#D03537" stroke-width="5" fill="none" d="M11 15V42M19 15V42M27 15V42M42 18H59M42 27H59M42 36H59M76 16V42M86 16V42"/>
+  <path stroke="#487188" stroke-width="5" fill="none" d="M12 61H28M12 71H28M12 81H28M46 61V86M56 61V86M75 64H91M75 77H91"/>
 </svg>
