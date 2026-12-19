@@ -1,8 +1,22 @@
+<div align="center">
+
 # 算木
 
-[![Gem Version](https://img.shields.io/gem/v/sangi.svg)](https://rubygems.org/gems/sangi)
-[![Ruby](https://img.shields.io/badge/ruby-%3E%3D%203.1.0-CC342D.svg?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+<p align="center">
+  <a href="https://rubygems.org/gems/sangi"><img src="https://img.shields.io/gem/v/sangi?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/sangi"><img src="https://img.shields.io/gem/dt/sangi?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="sangi.gemspec"><img src="https://img.shields.io/badge/Ruby-3.1%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.1.0"></a>
+  <a href="https://github.com/ydah/sangi/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/sangi/ci.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/sangi/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/sangi/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://github.com/ydah/sangi/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/sangi/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
+  <a href="https://github.com/ydah/sangi/issues"><img src="https://img.shields.io/github/issues/ydah/sangi?style=flat-square&amp;label=issues" alt="Open issues"></a>
+</p>
+
+</div>
 
 此器者，象算木之法，以西字之畫陳整數加減之程者也。其器以紅玉之術作之，行於命令之列。甲行、乙行存本數以爲觀，作行則置棒一枚，去棒一枚，令算術進退之迹，皆見於目。
 
