@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reference Guide | sangi</title>
+  <meta name="description" content="正負の整数を入力し、算木の動きを一手ずつ端末で確かめられます。">
+  <link rel="icon" href="../gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Project">
+    <a class="brand" href="../"><img src="../gem.svg" width="36" height="36" alt="">sangi</a>
+    <a href="https://github.com/ydah/sangi">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main class="manual">
+  <aside><details open><summary>On this page</summary>
+<a href="#用法">用法</a>
+<a href="#所受之式">所受之式</a>
+<a href="#鍵法">鍵法</a>
+<a href="#選項">選項</a>
+<a href="#例">例</a>
+<a href="#未及">未及</a>
+</details></aside>
+  <article>
+    <h1>Reference Guide</h1>
+    <p>Examples and options from the <a href="https://github.com/ydah/sangi#readme">sangi README on main</a>. Check the <a href="https://rubygems.org/gems/sangi">published version</a> for release availability.</p>
+<h2 id="用法">用法</h2>
+<pre><code>exe/sangi
+exe/sangi &quot;128+47&quot;
+exe/sangi &quot;100-7&quot; --all
+exe/sangi &quot;-12+7&quot; --learn
+exe/sangi &quot;3--5&quot; --mode hist --all
+exe/sangi &quot;128+47&quot; --export steps.txt
+</code></pre>
+<p>無引數而起之，則入讀評印之場，待人書式。</p>
+<pre><code>sangi&gt; 7+8
+</code></pre>
+<h2 id="所受之式">所受之式</h2>
+<p>今之初版，唯受二項有符整數之加減。</p>
+<pre><code>1+2
+1 - 2
+-1+2
+-1 - 2
+3--5
+3 - -5
+0+0
+</code></pre>
+<h2 id="鍵法">鍵法</h2>
+<p>觀段之時，用鍵如下。</p>
+<pre><code>n / Enter  進一段
+p          退一段
+r          還始段
+e          至終段
+a          自行進止
+q          去觀段
+?          示鍵法
+</code></pre>
+<h2 id="選項">選項</h2>
+<pre><code>--mode edu|hist
+--zero blank|digit|circle
+--sign modern|slash|color|dual
+--explain none|brief|learn
+--learn
+--all
+--export PATH
+--max-digits N
+--max-steps N
+--no-color
+--version
+--help
+</code></pre>
+<p>教育之式，以 <code>0</code> 顯零，以今符 <code>-</code> 顯負數。史風之式，零則空之，負數則加斜記以識之。然史風者，取算木之風而濃之耳，非謂盡合古籍舊法，毫釐不差也。</p>
+<h2 id="例">例</h2>
+<pre><code>exe/sangi &quot;7+8&quot; --all
+exe/sangi &quot;99+1&quot; --all
+exe/sangi &quot;100-7&quot; --all
+exe/sangi &quot;-12+7&quot; --all
+exe/sangi &quot;3--5&quot; --all
+exe/sangi &quot;128+47&quot; --mode edu --learn --all
+exe/sangi &quot;128+47&quot; --mode hist --all
+exe/sangi &quot;128+47&quot; --zero blank --sign slash --all
+exe/sangi &quot;128+47&quot; --export steps.txt
+</code></pre>
+<p>其所得當如下。</p>
+<pre><code>7+8       -&gt; 15
+99+1      -&gt; 100
+100-7     -&gt; 93
+-12+7     -&gt; -5
+3--5      -&gt; 8
+128+47    -&gt; 175
+</code></pre>
+<h2 id="未及">未及</h2>
+<p>乘除、小數、分數、萬國符號之算木字、萬國符號之罫線、圖形窓、網版，今皆未及。數大則段亦多，畫幅亦廣。若端末座之幅不足，則出警辭；然終端狹隘，畫或折行。</p>
+  </article>
+</main>
+<footer>
+  <a href="https://rubygems.org/gems/sangi">RubyGems</a>
+  <a href="https://github.com/ydah/sangi#readme">README</a>
+  <a href="https://github.com/ydah/sangi/issues">Issues</a>
+</footer>
+</body>
+</html>
